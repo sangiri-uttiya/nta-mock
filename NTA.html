@@ -1,4 +1,3 @@
-<!-- saved from url=(0043)https://www.nta.ac.in/Quiz/Home/Paper?Lng=1 -->
 <html>
 
 <head>
@@ -15,7 +14,8 @@
     <meta name="keywords" content="">
     <link rel="icon" type="image/x-icon" href="https://www.nta.ac.in/img/favicon.ico">
     <link type="text/css" rel="stylesheet" href="./NTA_files/theme-fonts.css">
-    <link type="text/css" rel="stylesheet" href="./NTA_files/all.css">
+    <!-- <link type="text/css" rel="stylesheet" href="./NTA_files/all.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     <link type="text/css" rel="stylesheet" href="./NTA_files/bootstrap.min.css">
     <link type="text/css" rel="stylesheet" href="./NTA_files/animate.css">
     <link type="text/css" rel="stylesheet" href="./NTA_files/stylearea.default.css">
@@ -32,6 +32,16 @@
     <link href="./NTA_files/quiz-custom.css" rel="stylesheet">
     <link href="./NTA_files/dataTables.bootstrap.min.css" rel="stylesheet">
 
+    <style>
+
+        /* This is the new part: Increase the height of the question viewing area */
+        .question-height {
+            height: 55vh !important;
+            /* vh = percentage of viewport height */
+        }
+    </style>
+
+
 </head>
 
 <body style="">
@@ -39,53 +49,7 @@
     <input type="hidden" id="hdfObserverID" name="ObserverID" value="">
     <div id="all">
 
-        <div class="top-bar">
-            <div class="container">
-                <div class="col-md-12">
-                    <div class="top-links">
-                        <ul>
-                            <li class=""><a href="https://www.nta.ac.in/"><i class="fa fa-user"></i>Home</a></li>
-                            <li class="">
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="clear"></div>
-        <header class="main-header">
-            <div class="navbar-affixed-top affix-top" data-spy="affix" data-offset-top="200">
-                <div class="navbar navbar-default yamm" role="navigation" id="navbar">
-                    <div class="container col-md-12 col-xs-12">
-                        <div class="navbar-header col-md-1 col-xs-6">
-                            <a class="navbar-brand home" style="position:center;" href="https://www.nta.ac.in/"
-                                target="_blank"><img style="height:70px;" src="./NTA_files/150g.png"
-                                    class="img-responsive"> </a>
-                        </div>
-                        <div class="navbar-header col-md-3 col-xs-6" style="border-right-style: solid;">
-                            <a class="navbar-brand home" style="position:; margin-top:5px" href="https://www.nta.ac.in/"
-                                target="_blank"> <img src="./NTA_files/NTA_logo.png" alt="NTA logo"
-                                    class="img-responsive"> </a>
-                        </div>
-                        <div class="navbar-header col-md-3 col-xs-6">
-                            <a class="navbar-brand home pull-left" style="position:center;padding-top:5px"
-                                href="https://education.gov.in/" target="_blank"><img src="./NTA_files/moe1.png"
-                                    style="width:240px;" class="img-responsive"> </a>
-                        </div>
-                        <div class="navbar-header col-md-2 col-xs-6">
-                            <a class="navbar-brand home" style="position:center;padding-top:5px"
-                                href="https://amritmahotsav.nic.in/" target="_blank"><img src="./NTA_files/akam.png"
-                                    style="height: 60px;" class="img-responsive"> </a>
-                        </div>
-                        <div class="navbar-header col-md-3 col-xs-6 pull-right">
 
-
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </header>
         <script type="text/javascript">
 
             var sessionTimeout = 20;
@@ -3622,17 +3586,11 @@
 
         </div>
 
-        <div id="copyright" style="background-color:#012B55">
-            <div class="container">
-                <div class="col-md-12">
-                    <p class="text-center">© All Rights Reserved - National Testing Agency</p>
-                </div>
-            </div>
-        </div>
+
     </div>
 
-    <script type="text/javascript" src="./NTA_files/bootstrap.min.js.download"></script>
     <script type="text/javascript" src="./NTA_files/jquery.min.js.download"></script>
+    <script type="text/javascript" src="./NTA_files/bootstrap.min.js.download"></script>
     <script type="text/javascript" src="./NTA_files/bootstrap.min(1).js.download"></script>
     <script type="text/javascript" src="./NTA_files/jquery.cookie.js.download"></script>
     <script type="text/javascript" src="./NTA_files/jquery-ui.min.js.download"></script>
